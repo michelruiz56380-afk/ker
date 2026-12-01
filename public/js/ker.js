@@ -263,7 +263,7 @@
 
   /* ---------- Apparitions au scroll ---------- */
   if (!reduce && "IntersectionObserver" in window) {
-    var sel = ".band h2, .band .lede, .band .eyebrow, .claim, .side, .duo__map, .conclusion, .engine2, .engine-end, .panel__grid, .case, .sector, .trust3, .chap, .tier, .city, .demo-note, .form, .caseend";
+    var sel = ".band h2, .band .lede, .band .eyebrow, .claim, .side, .duo__map, .conclusion, .engine2, .engine-end, .panel__grid, .case, .sector, .assure, .chap, .tier, .city, .demo-note, .form, .caseend";
     var rv = new IntersectionObserver(function(en){ en.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("is-in"); rv.unobserve(e.target); } }); }, {rootMargin: "0px 0px -8% 0px"});
     $$(sel).forEach(function(el){
       if (el.closest(".hero") || el.closest(".casehero") || el.closest("[hidden]")) return;

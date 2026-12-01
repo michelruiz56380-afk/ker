@@ -609,16 +609,17 @@ dialog.lb::backdrop{background:rgba(6,14,20,.88)}
 .btn--ink:hover{background:rgba(16,34,48,.06)}
 @media (max-width:1000px){.sectors{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sector--main{grid-column:1 / -1}}
 @media (max-width:620px){.sectors{grid-template-columns:minmax(0,1fr)}}
-.trust3{margin-top:clamp(48px,6vw,80px);background:var(--night);color:var(--white);border-radius:4px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px)}
-.trust3 h3{font-size:clamp(1.3rem,1.1rem + .8vw,1.8rem)}
-.trust3 .claim{margin-top:14px}
-.trust3>div>p:last-child{margin-top:14px;color:#c6d1da}
-.pending{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.pending li{border:1px dashed #4b6577;border-radius:3px;padding:14px 16px;display:grid;gap:6px}
-.pending strong{font-weight:600}
-.pending span{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:#f0b35a}
-@media (max-width:900px){.trust3{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:520px){.pending{grid-template-columns:1fr}}
+/* 08 — Garanties : 8 cartes, 4 colonnes desktop, 2 tablette, 1 mobile */
+.assures{list-style:none;margin:clamp(32px,4vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.assure{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:22px;display:grid;gap:10px;align-content:start;min-width:0;transition:border-color var(--dur-fast),transform var(--dur-fast)}
+.assure:hover{border-color:var(--ink)}
+.assure__top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.assure__n{font-family:var(--f-mono);font-size:var(--t-label);letter-spacing:.1em;color:var(--orange-ink)}
+.assure svg{width:28px;height:28px;color:var(--ink)}
+.assure h3{font-size:1.08rem;line-height:1.2}
+.assure p{color:var(--ink-soft);font-size:.94rem}
+@media (max-width:1000px){.assures{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.assures{grid-template-columns:minmax(0,1fr)}}
 
 /* 07 — Démonstration */
 .form__error{color:var(--state-red);font-size:.9rem;margin-top:12px}
